@@ -1,0 +1,19 @@
+CLAUDE.md
+  s_10771b71e3af03::t_775026a330570b 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e268b0fa59f15172aade3068a3f3a12f22920424",
+  "prompts": {},
+  "sessions": {
+    "s_10771b71e3af03": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3357393f-9db1-4869-9507-de08acfa7bc8",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Joshua Swain <joshuasw@zillowgroup.com>"
+    }
+  }
+}
